@@ -13,6 +13,16 @@ PrintSim is one Python file, `print_sim.py`. It is split into these parts:
 9. **Pipeline helper** - runs the analysis and makes the report.
 10. **GUI** - Tkinter window.
 
+## Example renders
+
+![Feature type](screenshots/feature.png)
+
+*Feature type view.*
+
+![Sag](screenshots/sag.png)
+
+*Sag / droop view with 5x exaggeration.*
+
 ## Physics model
 
 - Each extrusion line is checked against the layer below.

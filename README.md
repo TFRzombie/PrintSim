@@ -4,6 +4,28 @@ A 3D print simulator for Klipper printers. Tuned for the Elegoo Neptune 4 Max wi
 
 PrintSim reads a sliced G-code file and plays the print back layer by layer in 3D. It predicts print time, shows where the part sags or warps, and checks the hotend flow limit.
 
+## Screenshots
+
+![Layer-by-layer 3D view colored by feature type](docs/screenshots/feature.png)
+
+*Layer-by-layer 3D view, colored by feature type.*
+
+![Sag and droop view, exaggerated 5x](docs/screenshots/sag.png)
+
+*Sag / droop view with 5x exaggeration. Red lines show where overhangs droop.*
+
+![Warp lift view, exaggerated 8x](docs/screenshots/warp.png)
+
+*Warp lift view with 8x exaggeration. Corners lift as the part grows.*
+
+![Speed view](docs/screenshots/speed.png)
+
+*Speed view, colored by toolhead speed.*
+
+![First-layer view from the top](docs/screenshots/first-layer.png)
+
+*First layer from the top, colored by first-layer squish.*
+
 ## Features
 
 - **Printer profiles** - reads settings from the G-code itself (most slicers embed the whole config), from a slicer profile (`.ini` / Orca `.json`), from Klipper's `printer.cfg`, or live from the printer over the network (Moonraker, port 7125).

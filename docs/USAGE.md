@@ -1,5 +1,19 @@
 # Using PrintSim
 
+## Screenshots
+
+| Feature type | Sag / droop (5x) |
+| --- | --- |
+| ![Feature type](screenshots/feature.png) | ![Sag](screenshots/sag.png) |
+
+| Warp lift (8x) | Speed |
+| --- | --- |
+| ![Warp](screenshots/warp.png) | ![Speed](screenshots/speed.png) |
+
+![First layer](screenshots/first-layer.png)
+
+*First layer from the top, colored by first-layer squish.*
+
 ## Open a G-code file
 
 You can open a file in four ways:
